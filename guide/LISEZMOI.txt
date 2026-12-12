@@ -1,0 +1,7 @@
+Captures du guide de l'export (page « Récupérer ton export »).
+11 étapes, une capture iPhone et une Android par étape, en JPEG 600 x 700 px (qualité 85) :
+  iphone-1.jpg … iphone-11.jpg   (à faire)
+  android-1.jpg … android-11.jpg
+Tant qu'un fichier manque, la page affiche un cadre pointillé à sa place.
+Attention : aucune donnée personnelle visible (nom, pseudo, photo, e-mail).
+Les captures Android 2, 5, 6 et 9 ont été masquées (pseudo remplacé par « ton_pseudo », photo par un rond gris).
